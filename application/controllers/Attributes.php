@@ -170,9 +170,9 @@ class Attributes extends Secure_Controller
 		$this->load->view('attributes/form', $data);
 	}
 
-	public function delete_value($attribute_id)
+	public function delete_value($attribute_value, $definition_id)
 	{
-		return $this->Attribute->delete_value($attribute_id);
+		return $this->Attribute->delete_value($attribute_value, $definition_id);
 	}
 
 	public function delete()

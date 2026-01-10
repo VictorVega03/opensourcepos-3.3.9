@@ -86,7 +86,7 @@ class Customer extends Person
 			//append those fields to base parent object, we we have a complete empty object
 			foreach($this->db->list_fields('customers') as $field)
 			{
-				$person_obj->$field = '';
+				$person_obj = (object) parent::get_info(-1);
 			}
 
 			return $person_obj;
